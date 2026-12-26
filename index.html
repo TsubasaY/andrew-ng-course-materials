@@ -1,159 +1,197 @@
-<!DOCTYPE html>
-<html lang="zh-CN"><head><meta charset="utf-8">
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>吴恩达 AI 课程材料 · 目录索引 / Andrew Ng Course Materials</title>
+<title>吴恩达 AI 课程材料 · Andrew Ng AI Course Materials</title>
 <style>
-  :root { --ink:#1d2129; --muted:#6b7280; --line:#e5e7eb; --accent:#2563eb; }
-  * { box-sizing:border-box; }
-  body { margin:0; padding:32px 20px 60px; font-family:-apple-system,"Segoe UI","Microsoft YaHei",sans-serif; color:var(--ink); background:#fbfbfc; line-height:1.6; }
-  .wrap { max-width:1020px; margin:0 auto; }
-  h1 { font-size:26px; margin:0; letter-spacing:.3px; }
-  h1 .sub { display:block; font-size:15px; font-weight:400; color:var(--muted); letter-spacing:.4px; margin-top:5px; }
-  .meta { color:var(--muted); font-size:13.5px; margin:14px 0 22px; }
-  .nav { display:flex; flex-wrap:wrap; gap:8px; margin-bottom:22px; }
-  .nav a { font-size:13px; text-decoration:none; color:var(--accent); border:1px solid var(--line); background:#fff; border-radius:999px; padding:5px 12px; }
-  .nav a:hover { border-color:var(--accent); }
-  .nav a span { color:var(--muted); }
-  #q { width:100%; padding:10px 14px; font-size:14px; border:1px solid var(--line); border-radius:10px; background:#fff; margin-bottom:6px; }
-  .hint { color:#9aa1ab; font-size:12.5px; margin:0 0 24px; }
-  h2 { font-size:17px; margin:34px 0 6px; padding-left:10px; border-left:4px solid var(--accent); }
-  h2 .sub { display:block; font-size:13px; font-weight:400; color:var(--muted); margin-top:2px; }
-  .note { color:#374151; font-size:13px; margin:8px 0 10px; }
-  .note .en { color:#9aa1ab; font-size:12.5px; font-style:italic; display:block; margin-top:2px; }
-  table { width:100%; border-collapse:collapse; background:#fff; border:1px solid var(--line); border-radius:10px; overflow:hidden; }
-  th, td { text-align:left; padding:10px 12px; font-size:13.5px; border-bottom:1px solid var(--line); vertical-align:top; }
-  th { background:#f5f7fa; font-weight:600; color:#374151; font-size:12.5px; letter-spacing:.3px; }
-  tr:last-child td { border-bottom:none; }
-  td.fn { width:35%; }
-  td.fn a { color:var(--ink); text-decoration:none; border-bottom:1px dashed #c7cdd6; word-break:break-all; }
-  td.fn a:hover { color:var(--accent); border-color:var(--accent); }
-  .fn2 { color:#9aa1ab; font-size:12.5px; display:block; margin-top:2px; }
-  td.ds { color:#374151; }
-  td.ds .en { color:#8b93a1; font-size:12.5px; font-style:italic; margin-top:3px; }
-  td.sz { width:86px; text-align:right; color:var(--muted); white-space:nowrap; }
-  footer { margin-top:44px; color:var(--muted); font-size:12.5px; border-top:1px solid var(--line); padding-top:14px; }
-</style>
-</head><body><div class="wrap">
-<h1>吴恩达 AI 课程材料 · 目录索引<span class="sub">Andrew Ng AI Course Materials — Index</span></h1>
-<p class='meta'>共 62 个文件 / files ｜ 275.1 MB ｜ 归档 2026-12-25 ｜ 公开渠道收集，仅供个人学习</p>
-<div class='nav'>
-<a href='#01_CS229_机器学习'>01_CS229_机器学习 <span>· CS229 · Machine Learning</span>（10）</a>
-<a href='#02_CS230_深度学习'>02_CS230_深度学习 <span>· CS230 · Deep Learning</span>（28）</a>
-<a href='#03_机器学习专项课程讲义2022新版'>03_机器学习专项课程讲义(2022新版) <span>· Machine Learning Specialization (2022) · Lecture Notes</span>（10）</a>
-<a href='#04_中文笔记'>04_中文笔记 <span>· Chinese Study Notes</span>（2）</a>
-<a href='#05_课程大纲与教案'>05_课程大纲与教案 <span>· Syllabi and Teaching Plans</span>（4）</a>
-<a href='#06_速查表Cheatsheet'>06_速查表Cheatsheet <span>· Cheatsheets</span>（6）</a>
-</div>
-<input id="q" type="search" placeholder="中英双语检索 / search in Chinese or English：CS230、讲义、cheatsheet、Week 2 …">
-<p class="hint">灰色斜体是英文原名或英文说明，方便对照原课程页面。</p>
-<h2 id='01_CS229_机器学习'>01_CS229_机器学习<span class='sub'>CS229 &#183; Machine Learning</span></h2>
-<p class='note'>斯坦福 CS229《Machine Learning》，吴恩达主讲。这门课的讲义是整套材料里最值得慢慢读的部分。<span class='en'>Stanford CS229 Machine Learning, taught by Andrew Ng. The lecture notes are the most enduring text in this collection.</span></p>
+:root{--ink:#1b1f24;--muted:#6b7280;--line:#e5e7eb;--accent:#1a56db;--bg:#fbfbfd}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 -apple-system,"Segoe UI","Microsoft YaHei",sans-serif}
+.wrap{max-width:1080px;margin:0 auto;padding:40px 24px 80px}
+h1{font-size:30px;margin:0 0 4px}
+.sub{color:var(--muted);font-size:15px;margin-bottom:6px}
+.meta{color:var(--muted);font-size:13.5px;margin-bottom:22px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px}
+.chips a{display:inline-block;padding:6px 12px;border:1px solid var(--line);border-radius:999px;background:#fff;color:var(--accent);text-decoration:none;font-size:13.5px}
+.chips a:hover{border-color:var(--accent)}
+#q{width:100%;padding:12px 14px;border:1px solid var(--line);border-radius:10px;font-size:15px;background:#fff}
+.hint{color:var(--muted);font-size:12.5px;margin:8px 0 28px}
+h2{font-size:20px;margin:44px 0 2px;padding-left:12px;border-left:4px solid var(--accent)}
+h2 .en{display:block;font-weight:400;font-size:13px;color:var(--muted);letter-spacing:.02em}
+.desc{margin:10px 0 14px;font-size:14.5px}
+.desc .en{display:block;color:var(--muted);font-size:13px;font-style:italic}
+table{width:100%;border-collapse:collapse;font-size:14.5px;background:#fff;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+th,td{padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top;text-align:left}
+th{background:#f5f6f8;font-size:13px;color:#374151;font-weight:600}
+td.sz{white-space:nowrap;color:var(--muted);font-size:13px;text-align:right}
+td a{color:var(--ink);text-decoration:none;border-bottom:1px dashed #c7ccd4;word-break:break-all}
+td a:hover{color:var(--accent);border-color:var(--accent)}
+td .en{display:block;color:var(--muted);font-size:12.5px;font-style:italic;margin-top:3px}
+tr:last-child td{border-bottom:none}
+tr.zh{background:#f7fbff}
+footer{margin-top:56px;color:var(--muted);font-size:12.5px;line-height:1.8;border-top:1px solid var(--line);padding-top:18px}
+</style></head><body><div class="wrap">
+<h1>吴恩达 AI 课程材料 · 目录索引</h1>
+<div class="sub">Andrew Ng AI Course Materials — Index</div>
+<div class="meta">共 111 个文件 · 934.3 MB · 公开渠道收集，仅供个人学习 · 中文版为机器翻译（DeepSeek），对照英文原件使用</div>
+
+<div class="chips"><a href="#01_CS229_机器学习">01_CS229_机器学习</a><a href="#02_CS230_深度学习">02_CS230_深度学习</a><a href="#03_机器学习专项课程讲义(2022新版)">03_机器学习专项课程讲义(2022新版)</a><a href="#04_中文笔记">04_中文笔记</a><a href="#05_课程大纲与教案">05_课程大纲与教案</a><a href="#06_速查表Cheatsheet">06_速查表Cheatsheet</a></div>
+<input id="q" placeholder="中英双语检索 / search in Chinese or English：CS230、讲义、cheatsheet、Week 2 …">
+<div class="hint">灰色斜体是英文原名或英文说明。“中文版”为机器翻译生成，原版式、图表保留。</div>
+<h2 id="01_CS229_机器学习">01_CS229_机器学习<span class="en">CS229 · Machine Learning (Stanford)</span></h2>
+<div class="desc">斯坦福 CS229《机器学习》，吴恩达主讲。这门课的讲义是整套材料里最值得慢慢读的部分。<span class="en">Stanford CS229 Machine Learning, taught by Andrew Ng. The lecture notes are the most enduring text in this collection.</span></div>
 <table><thead><tr><th>文件 / File</th><th>说明 / Description</th><th style="text-align:right">大小</th></tr></thead><tbody>
-<tr><td class='fn'><a href='01_CS229_%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0/CS229_%E5%AE%98%E6%96%B9%E5%85%A8%E9%83%A8%E6%9D%90%E6%96%99.zip'>CS229_官方全部材料.zip</a></td><td class='ds'><div>斯坦福 SEE 打包的整套 CS229 材料：分章讲义、习题与答案、20 讲课堂文字实录</div><div class='en'>CS229 all course materials from Stanford Engineering Everywhere — topic notes, problem sets with solutions, 20 lecture transcripts</div></td><td class='sz'>11.27 MB</td></tr>
-<tr><td class='fn'><a href='01_CS229_%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0/CS229_%E4%B8%BB%E8%AE%B2%E4%B9%89_%E5%90%88%E5%B9%B6%E7%89%88.pdf'>CS229_主讲义_合并版.pdf</a></td><td class='ds'><div>官网 main_notes.pdf，全部章节合并成一册，入门先读这本</div><div class='en'>CS229 main lecture notes — all chapters merged (main_notes.pdf)</div></td><td class='sz'>5.11 MB</td></tr>
-<tr><td class='fn'><a href='01_CS229_%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0/cs229-cvxopt.pdf'>cs229-cvxopt.pdf</a></td><td class='ds'><div>凸优化补充讲义</div><div class='en'>Convex Optimization Overview</div></td><td class='sz'>149 KB</td></tr>
-<tr><td class='fn'><a href='01_CS229_%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0/cs229-gp.pdf'>cs229-gp.pdf</a></td><td class='ds'><div>高斯过程讲义</div><div class='en'>Gaussian Processes</div></td><td class='sz'>151 KB</td></tr>
-<tr><td class='fn'><a href='01_CS229_%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0/cs229-hmm.pdf'>cs229-hmm.pdf</a></td><td class='ds'><div>隐马尔可夫模型讲义</div><div class='en'>Hidden Markov Models</div></td><td class='sz'>198 KB</td></tr>
-<tr><td class='fn'><a href='01_CS229_%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0/cs229-linalg.pdf'>cs229-linalg.pdf</a></td><td class='ds'><div>线性代数复习讲义</div><div class='en'>Linear Algebra Review and Reference</div></td><td class='sz'>165 KB</td></tr>
-<tr><td class='fn'><a href='01_CS229_%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0/cs229-prob.pdf'>cs229-prob.pdf</a></td><td class='ds'><div>概率论复习讲义</div><div class='en'>Probability Theory Review</div></td><td class='sz'>147 KB</td></tr>
-<tr><td class='fn'><a href='01_CS229_%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0/info.pdf'>info.pdf</a></td><td class='ds'><div>课程信息与规定</div><div class='en'>Course Information</div></td><td class='sz'>25 KB</td></tr>
-<tr><td class='fn'><a href='01_CS229_%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0/ML-advice.pdf'>ML-advice.pdf</a></td><td class='ds'><div>做项目时的经验清单，讲“模型不行时下一步试什么”</div><div class='en'>Machine Learning Advice — what to try next when a model underperforms</div></td><td class='sz'>313 KB</td></tr>
-<tr><td class='fn'><a href='01_CS229_%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0/schedule.pdf'>schedule.pdf</a></td><td class='ds'><div>讲授日程，可当教案看</div><div class='en'>Course Schedule</div></td><td class='sz'>24 KB</td></tr>
+<tr><td><a href="01_CS229_机器学习/CS229_主讲义_合并版.pdf">CS229_主讲义_合并版.pdf</a></td><td>官网 main_notes.pdf，全部章节合并成一册，入门先读这本<span class="en">CS229 main lecture notes, all chapters merged</span></td><td class="sz">5.1 MB</td></tr>
+<tr class="zh"><td><a href="01_CS229_机器学习/CS229_主讲义_合并版_中文版.pdf">CS229_主讲义_合并版_中文版.pdf</a></td><td>官网 main_notes.pdf，全部章节合并成一册，入门先读这本 · 中文翻译版（DeepSeek 全文翻译，保留原版式与插图）<span class="en">CS229 main lecture notes, all chapters merged · Chinese translation</span></td><td class="sz">14.2 MB</td></tr>
+<tr><td><a href="01_CS229_机器学习/CS229_官方全部材料.zip">CS229_官方全部材料.zip</a></td><td>斯坦福 SEE 打包的整套 CS229 材料：分章讲义、习题与答案、20 讲课堂文字实录<span class="en">CS229 all course materials from Stanford SEE</span></td><td class="sz">11.3 MB</td></tr>
+<tr><td><a href="01_CS229_机器学习/ML-advice.pdf">ML-advice.pdf</a></td><td>做项目时的经验清单，讲“模型不行时下一步试什么”<span class="en">Machine Learning Advice — what to try next when a model underperforms</span></td><td class="sz">313.5 KB</td></tr>
+<tr class="zh"><td><a href="01_CS229_机器学习/ML-advice_中文版.pdf">ML-advice_中文版.pdf</a></td><td>做项目时的经验清单，讲“模型不行时下一步试什么” · 中文翻译版（DeepSeek 全文翻译，保留原版式与插图）<span class="en">Machine Learning Advice — what to try next when a model underperforms · Chinese translation</span></td><td class="sz">9.6 MB</td></tr>
+<tr><td><a href="01_CS229_机器学习/cs229-cvxopt.pdf">cs229-cvxopt.pdf</a></td><td>凸优化补充讲义<span class="en">Convex Optimization Overview</span></td><td class="sz">148.9 KB</td></tr>
+<tr class="zh"><td><a href="01_CS229_机器学习/cs229-cvxopt_中文版.pdf">cs229-cvxopt_中文版.pdf</a></td><td>凸优化补充讲义 · 中文翻译版（DeepSeek 全文翻译，保留原版式与插图）<span class="en">Convex Optimization Overview · Chinese translation</span></td><td class="sz">9.3 MB</td></tr>
+<tr><td><a href="01_CS229_机器学习/cs229-gp.pdf">cs229-gp.pdf</a></td><td>高斯过程讲义<span class="en">Gaussian Processes</span></td><td class="sz">151.0 KB</td></tr>
+<tr class="zh"><td><a href="01_CS229_机器学习/cs229-gp_中文版.pdf">cs229-gp_中文版.pdf</a></td><td>高斯过程讲义 · 中文翻译版（DeepSeek 全文翻译，保留原版式与插图）<span class="en">Gaussian Processes · Chinese translation</span></td><td class="sz">9.4 MB</td></tr>
+<tr><td><a href="01_CS229_机器学习/cs229-hmm.pdf">cs229-hmm.pdf</a></td><td>隐马尔可夫模型讲义<span class="en">Hidden Markov Models</span></td><td class="sz">197.8 KB</td></tr>
+<tr class="zh"><td><a href="01_CS229_机器学习/cs229-hmm_中文版.pdf">cs229-hmm_中文版.pdf</a></td><td>隐马尔可夫模型讲义 · 中文翻译版（DeepSeek 全文翻译，保留原版式与插图）<span class="en">Hidden Markov Models · Chinese translation</span></td><td class="sz">9.4 MB</td></tr>
+<tr><td><a href="01_CS229_机器学习/cs229-linalg.pdf">cs229-linalg.pdf</a></td><td>线性代数复习讲义<span class="en">Linear Algebra Review and Reference</span></td><td class="sz">164.6 KB</td></tr>
+<tr class="zh"><td><a href="01_CS229_机器学习/cs229-linalg_中文版.pdf">cs229-linalg_中文版.pdf</a></td><td>线性代数复习讲义 · 中文翻译版（DeepSeek 全文翻译，保留原版式与插图）<span class="en">Linear Algebra Review and Reference · Chinese translation</span></td><td class="sz">9.3 MB</td></tr>
+<tr><td><a href="01_CS229_机器学习/cs229-prob.pdf">cs229-prob.pdf</a></td><td>概率论复习讲义<span class="en">Probability Theory Review</span></td><td class="sz">147.5 KB</td></tr>
+<tr class="zh"><td><a href="01_CS229_机器学习/cs229-prob_中文版.pdf">cs229-prob_中文版.pdf</a></td><td>概率论复习讲义 · 中文翻译版（DeepSeek 全文翻译，保留原版式与插图）<span class="en">Probability Theory Review · Chinese translation</span></td><td class="sz">9.4 MB</td></tr>
+<tr><td><a href="01_CS229_机器学习/info.pdf">info.pdf</a></td><td>课程信息与规定<span class="en">Course Information</span></td><td class="sz">24.8 KB</td></tr>
+<tr class="zh"><td><a href="01_CS229_机器学习/info_中文版.pdf">info_中文版.pdf</a></td><td>课程信息与规定 · 中文翻译版（DeepSeek 全文翻译，保留原版式与插图）<span class="en">Course Information · Chinese translation</span></td><td class="sz">9.3 MB</td></tr>
+<tr><td><a href="01_CS229_机器学习/schedule.pdf">schedule.pdf</a></td><td>讲授日程，可当教案用<span class="en">Course Schedule</span></td><td class="sz">24.0 KB</td></tr>
+<tr class="zh"><td><a href="01_CS229_机器学习/schedule_中文版.pdf">schedule_中文版.pdf</a></td><td>讲授日程，可当教案用 · 中文翻译版（DeepSeek 全文翻译，保留原版式与插图）<span class="en">Course Schedule · Chinese translation</span></td><td class="sz">9.3 MB</td></tr>
 </tbody></table>
-<h2 id='02_CS230_深度学习'>02_CS230_深度学习<span class='sub'>CS230 &#183; Deep Learning</span></h2>
-<p class='note'>斯坦福 CS230《Deep Learning》，内容与 Coursera 深度学习专项课程（DLS）一致；C1M1–C5M4 就是 DLS 那套带标注 slides 的原版。<span class='en'>Stanford CS230 Deep Learning, aligned with the Coursera Deep Learning Specialization. The C1M1–C5M4 files are the original annotated slides.</span></p>
+<h2 id="02_CS230_深度学习">02_CS230_深度学习<span class="en">CS230 · Deep Learning (Stanford)</span></h2>
+<div class="desc">斯坦福 CS230《深度学习》，内容与 Coursera 深度学习专项课程（DLS）一致；C1M1–C5M4 就是 DLS 那套带标注 slides 的原版。<span class="en">Stanford CS230 Deep Learning — same content as the Coursera Deep Learning Specialization (DLS).</span></div>
 <table><thead><tr><th>文件 / File</th><th>说明 / Description</th><th style="text-align:right">大小</th></tr></thead><tbody>
-<tr><td class='fn'><a href='02_CS230_%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0/C1M1.pdf'>C1M1.pdf</a></td><td class='ds'><div>深度学习专项课程 C1《神经网络与深度学习》第 1 模块讲义（课程里那套带标注 slides）</div><div class='en'>Deep Learning Specialization — Course 1 (Neural Networks and Deep Learning), Module 1 lecture notes</div></td><td class='sz'>2.11 MB</td></tr>
-<tr><td class='fn'><a href='02_CS230_%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0/C1M2.pdf'>C1M2.pdf</a></td><td class='ds'><div>深度学习专项课程 C1《神经网络与深度学习》第 2 模块讲义（课程里那套带标注 slides）</div><div class='en'>Deep Learning Specialization — Course 1 (Neural Networks and Deep Learning), Module 2 lecture notes</div></td><td class='sz'>2.71 MB</td></tr>
-<tr><td class='fn'><a href='02_CS230_%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0/C1M3.pdf'>C1M3.pdf</a></td><td class='ds'><div>深度学习专项课程 C1《神经网络与深度学习》第 3 模块讲义（课程里那套带标注 slides）</div><div class='en'>Deep Learning Specialization — Course 1 (Neural Networks and Deep Learning), Module 3 lecture notes</div></td><td class='sz'>1.92 MB</td></tr>
-<tr><td class='fn'><a href='02_CS230_%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0/C1M4.pdf'>C1M4.pdf</a></td><td class='ds'><div>深度学习专项课程 C1《神经网络与深度学习》第 4 模块讲义（课程里那套带标注 slides）</div><div class='en'>Deep Learning Specialization — Course 1 (Neural Networks and Deep Learning), Module 4 lecture notes</div></td><td class='sz'>3.02 MB</td></tr>
-<tr><td class='fn'><a href='02_CS230_%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0/C2M1.pdf'>C2M1.pdf</a></td><td class='ds'><div>深度学习专项课程 C2《改善深层神经网络》第 1 模块讲义（课程里那套带标注 slides）</div><div class='en'>Deep Learning Specialization — Course 2 (Improving Deep Neural Networks), Module 1 lecture notes</div></td><td class='sz'>3.53 MB</td></tr>
-<tr><td class='fn'><a href='02_CS230_%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0/C2M2.pdf'>C2M2.pdf</a></td><td class='ds'><div>深度学习专项课程 C2《改善深层神经网络》第 2 模块讲义（课程里那套带标注 slides）</div><div class='en'>Deep Learning Specialization — Course 2 (Improving Deep Neural Networks), Module 2 lecture notes</div></td><td class='sz'>4.08 MB</td></tr>
-<tr><td class='fn'><a href='02_CS230_%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0/C2M3.pdf'>C2M3.pdf</a></td><td class='ds'><div>深度学习专项课程 C2《改善深层神经网络》第 3 模块讲义（课程里那套带标注 slides）</div><div class='en'>Deep Learning Specialization — Course 2 (Improving Deep Neural Networks), Module 3 lecture notes</div></td><td class='sz'>725 KB</td></tr>
-<tr><td class='fn'><a href='02_CS230_%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0/C3M1.pdf'>C3M1.pdf</a></td><td class='ds'><div>深度学习专项课程 C3《机器学习项目策略》第 1 模块讲义（课程里那套带标注 slides）</div><div class='en'>Deep Learning Specialization — Course 3 (Structuring Machine Learning Projects), Module 1 lecture notes</div></td><td class='sz'>902 KB</td></tr>
-<tr><td class='fn'><a href='02_CS230_%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0/C3M2.pdf'>C3M2.pdf</a></td><td class='ds'><div>深度学习专项课程 C3《机器学习项目策略》第 2 模块讲义（课程里那套带标注 slides）</div><div class='en'>Deep Learning Specialization — Course 3 (Structuring Machine Learning Projects), Module 2 lecture notes</div></td><td class='sz'>860 KB</td></tr>
-<tr><td class='fn'><a href='02_CS230_%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0/C4M1.pdf'>C4M1.pdf</a></td><td class='ds'><div>深度学习专项课程 C4《卷积神经网络》第 1 模块讲义（课程里那套带标注 slides）</div><div class='en'>Deep Learning Specialization — Course 4 (Convolutional Neural Networks), Module 1 lecture notes</div></td><td class='sz'>929 KB</td></tr>
-<tr><td class='fn'><a href='02_CS230_%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0/C4M2.pdf'>C4M2.pdf</a></td><td class='ds'><div>深度学习专项课程 C4《卷积神经网络》第 2 模块讲义（课程里那套带标注 slides）</div><div class='en'>Deep Learning Specialization — Course 4 (Convolutional Neural Networks), Module 2 lecture notes</div></td><td class='sz'>1.63 MB</td></tr>
-<tr><td class='fn'><a href='02_CS230_%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0/C4M3.pdf'>C4M3.pdf</a></td><td class='ds'><div>深度学习专项课程 C4《卷积神经网络》第 3 模块讲义（课程里那套带标注 slides）</div><div class='en'>Deep Learning Specialization — Course 4 (Convolutional Neural Networks), Module 3 lecture notes</div></td><td class='sz'>1.35 MB</td></tr>
-<tr><td class='fn'><a href='02_CS230_%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0/C4M4.pdf'>C4M4.pdf</a></td><td class='ds'><div>深度学习专项课程 C4《卷积神经网络》第 4 模块讲义（课程里那套带标注 slides）</div><div class='en'>Deep Learning Specialization — Course 4 (Convolutional Neural Networks), Module 4 lecture notes</div></td><td class='sz'>1.93 MB</td></tr>
-<tr><td class='fn'><a href='02_CS230_%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0/C5M1.pdf'>C5M1.pdf</a></td><td class='ds'><div>深度学习专项课程 C5《序列模型》第 1 模块讲义（课程里那套带标注 slides）</div><div class='en'>Deep Learning Specialization — Course 5 (Sequence Models), Module 1 lecture notes</div></td><td class='sz'>889 KB</td></tr>
-<tr><td class='fn'><a href='02_CS230_%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0/C5M2.pdf'>C5M2.pdf</a></td><td class='ds'><div>深度学习专项课程 C5《序列模型》第 2 模块讲义（课程里那套带标注 slides）</div><div class='en'>Deep Learning Specialization — Course 5 (Sequence Models), Module 2 lecture notes</div></td><td class='sz'>549 KB</td></tr>
-<tr><td class='fn'><a href='02_CS230_%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0/C5M3.pdf'>C5M3.pdf</a></td><td class='ds'><div>深度学习专项课程 C5《序列模型》第 3 模块讲义（课程里那套带标注 slides）</div><div class='en'>Deep Learning Specialization — Course 5 (Sequence Models), Module 3 lecture notes</div></td><td class='sz'>710 KB</td></tr>
-<tr><td class='fn'><a href='02_CS230_%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0/C5M4.pdf'>C5M4.pdf</a></td><td class='ds'><div>深度学习专项课程 C5《序列模型》第 4 模块讲义（课程里那套带标注 slides）</div><div class='en'>Deep Learning Specialization — Course 5 (Sequence Models), Module 4 lecture notes</div></td><td class='sz'>956 KB</td></tr>
-<tr><td class='fn'><a href='02_CS230_%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0/lecture-notes-3.pdf'>lecture-notes-3.pdf</a></td><td class='ds'><div>CS230 课堂讲义（第 3 讲）</div><div class='en'>CS230 Lecture 3 slides</div></td><td class='sz'>4.05 MB</td></tr>
-<tr><td class='fn'><a href='02_CS230_%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0/lecture-notes-4.pdf'>lecture-notes-4.pdf</a></td><td class='ds'><div>CS230 课堂讲义（第 4 讲）</div><div class='en'>CS230 Lecture 4 slides</div></td><td class='sz'>26.76 MB</td></tr>
-<tr><td class='fn'><a href='02_CS230_%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0/lecture-notes-5.pdf'>lecture-notes-5.pdf</a></td><td class='ds'><div>CS230 课堂讲义（第 5 讲）</div><div class='en'>CS230 Lecture 5 slides</div></td><td class='sz'>992 KB</td></tr>
-<tr><td class='fn'><a href='02_CS230_%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0/lecture-notes-6.pdf'>lecture-notes-6.pdf</a></td><td class='ds'><div>CS230 课堂讲义（第 6 讲）</div><div class='en'>CS230 Lecture 6 slides</div></td><td class='sz'>513 KB</td></tr>
-<tr><td class='fn'><a href='02_CS230_%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0/lecture-notes-7.pdf'>lecture-notes-7.pdf</a></td><td class='ds'><div>CS230 课堂讲义（第 7 讲）</div><div class='en'>CS230 Lecture 7 slides</div></td><td class='sz'>70.53 MB</td></tr>
-<tr><td class='fn'><a href='02_CS230_%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0/lecture-notes-8.pdf'>lecture-notes-8.pdf</a></td><td class='ds'><div>CS230 课堂讲义（第 8 讲）</div><div class='en'>CS230 Lecture 8 slides</div></td><td class='sz'>1.21 MB</td></tr>
-<tr><td class='fn'><a href='02_CS230_%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0/lecture-notes-9.pdf'>lecture-notes-9.pdf</a></td><td class='ds'><div>CS230 课堂讲义（第 9 讲）</div><div class='en'>CS230 Lecture 9 slides</div></td><td class='sz'>3.37 MB</td></tr>
-<tr><td class='fn'><a href='02_CS230_%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0/Lecture9.pdf'>Lecture9.pdf</a></td><td class='ds'><div>CS230 第 9 讲单独版本</div><div class='en'>CS230 Lecture 9 slides (standalone)</div></td><td class='sz'>4.28 MB</td></tr>
-<tr><td class='fn'><a href='02_CS230_%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0/Notation.pdf'>Notation.pdf</a></td><td class='ds'><div>课程符号约定表，看公式前先过一遍</div><div class='en'>Notation — symbol conventions used throughout the course</div></td><td class='sz'>256 KB</td></tr>
-<tr><td class='fn'><a href='02_CS230_%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0/Week1_slides.pdf'>Week1_slides.pdf</a></td><td class='ds'><div>开课第一周总览幻灯片：课程结构、什么是神经网络</div><div class='en'>CS230 Week 1 slides — course overview and what a neural network is</div></td><td class='sz'>25.37 MB</td></tr>
-<tr><td class='fn'><a href='02_CS230_%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0/Week2_slides.pdf'>Week2_slides.pdf</a></td><td class='ds'><div>开课第二周总览幻灯片：神经网络基础与向量化</div><div class='en'>CS230 Week 2 slides — neural network basics and vectorization</div></td><td class='sz'>4.52 MB</td></tr>
+<tr><td><a href="02_CS230_深度学习/C1M1.pdf">C1M1.pdf</a></td><td>神经网络与深度学习概论（Coursera DLS 课程 slides）<span class="en">Neural Networks and Deep Learning</span></td><td class="sz">2.1 MB</td></tr>
+<tr class="zh"><td><a href="02_CS230_深度学习/C1M1_中文版.pdf">C1M1_中文版.pdf</a></td><td>神经网络与深度学习概论（Coursera DLS 课程 slides） · 中文翻译版（DeepSeek 全文翻译，保留原版式与插图）<span class="en">Neural Networks and Deep Learning · Chinese translation</span></td><td class="sz">11.2 MB</td></tr>
+<tr><td><a href="02_CS230_深度学习/C1M2.pdf">C1M2.pdf</a></td><td>神经网络基础：逻辑回归、损失函数、梯度下降（Coursera DLS 课程 slides）<span class="en">Neural Network Basics</span></td><td class="sz">2.7 MB</td></tr>
+<tr class="zh"><td><a href="02_CS230_深度学习/C1M2_中文版.pdf">C1M2_中文版.pdf</a></td><td>神经网络基础：逻辑回归、损失函数、梯度下降（Coursera DLS 课程 slides） · 中文翻译版（DeepSeek 全文翻译，保留原版式与插图）<span class="en">Neural Network Basics · Chinese translation</span></td><td class="sz">11.2 MB</td></tr>
+<tr><td><a href="02_CS230_深度学习/C1M3.pdf">C1M3.pdf</a></td><td>浅层神经网络（Coursera DLS 课程 slides）<span class="en">Shallow Neural Networks</span></td><td class="sz">1.9 MB</td></tr>
+<tr class="zh"><td><a href="02_CS230_深度学习/C1M3_中文版.pdf">C1M3_中文版.pdf</a></td><td>浅层神经网络（Coursera DLS 课程 slides） · 中文翻译版（DeepSeek 全文翻译，保留原版式与插图）<span class="en">Shallow Neural Networks · Chinese translation</span></td><td class="sz">10.5 MB</td></tr>
+<tr><td><a href="02_CS230_深度学习/C1M4.pdf">C1M4.pdf</a></td><td>深层神经网络（Coursera DLS 课程 slides）<span class="en">Deep Neural Networks</span></td><td class="sz">3.0 MB</td></tr>
+<tr class="zh"><td><a href="02_CS230_深度学习/C1M4_中文版.pdf">C1M4_中文版.pdf</a></td><td>深层神经网络（Coursera DLS 课程 slides） · 中文翻译版（DeepSeek 全文翻译，保留原版式与插图）<span class="en">Deep Neural Networks · Chinese translation</span></td><td class="sz">11.9 MB</td></tr>
+<tr><td><a href="02_CS230_深度学习/C2M1.pdf">C2M1.pdf</a></td><td>机器学习项目实践策略（一）（Coursera DLS 课程 slides）<span class="en">Practical Aspects of Deep Learning I</span></td><td class="sz">3.5 MB</td></tr>
+<tr class="zh"><td><a href="02_CS230_深度学习/C2M1_中文版.pdf">C2M1_中文版.pdf</a></td><td>机器学习项目实践策略（一）（Coursera DLS 课程 slides） · 中文翻译版（DeepSeek 全文翻译，保留原版式与插图）<span class="en">Practical Aspects of Deep Learning I · Chinese translation</span></td><td class="sz">11.9 MB</td></tr>
+<tr><td><a href="02_CS230_深度学习/C2M2.pdf">C2M2.pdf</a></td><td>机器学习项目实践策略（二）（Coursera DLS 课程 slides）<span class="en">Practical Aspects of Deep Learning II</span></td><td class="sz">4.1 MB</td></tr>
+<tr class="zh"><td><a href="02_CS230_深度学习/C2M2_中文版.pdf">C2M2_中文版.pdf</a></td><td>机器学习项目实践策略（二）（Coursera DLS 课程 slides） · 中文翻译版（DeepSeek 全文翻译，保留原版式与插图）<span class="en">Practical Aspects of Deep Learning II · Chinese translation</span></td><td class="sz">12.7 MB</td></tr>
+<tr><td><a href="02_CS230_深度学习/C2M3.pdf">C2M3.pdf</a></td><td>超参数调优、批归一化与编程框架（Coursera DLS 课程 slides）<span class="en">Hyperparameter Tuning, Batch Norm and Frameworks</span></td><td class="sz">725.1 KB</td></tr>
+<tr class="zh"><td><a href="02_CS230_深度学习/C2M3_中文版.pdf">C2M3_中文版.pdf</a></td><td>超参数调优、批归一化与编程框架（Coursera DLS 课程 slides） · 中文翻译版（DeepSeek 全文翻译，保留原版式与插图）<span class="en">Hyperparameter Tuning, Batch Norm and Frameworks · Chinese translation</span></td><td class="sz">9.9 MB</td></tr>
+<tr><td><a href="02_CS230_深度学习/C3M1.pdf">C3M1.pdf</a></td><td>结构化机器学习项目（一）（Coursera DLS 课程 slides）<span class="en">Structuring Machine Learning Projects I</span></td><td class="sz">901.6 KB</td></tr>
+<tr class="zh"><td><a href="02_CS230_深度学习/C3M1_中文版.pdf">C3M1_中文版.pdf</a></td><td>结构化机器学习项目（一）（Coursera DLS 课程 slides） · 中文翻译版（DeepSeek 全文翻译，保留原版式与插图）<span class="en">Structuring Machine Learning Projects I · Chinese translation</span></td><td class="sz">10.0 MB</td></tr>
+<tr><td><a href="02_CS230_深度学习/C3M2.pdf">C3M2.pdf</a></td><td>结构化机器学习项目（二）（Coursera DLS 课程 slides）<span class="en">Structuring Machine Learning Projects II</span></td><td class="sz">860.2 KB</td></tr>
+<tr class="zh"><td><a href="02_CS230_深度学习/C3M2_中文版.pdf">C3M2_中文版.pdf</a></td><td>结构化机器学习项目（二）（Coursera DLS 课程 slides） · 中文翻译版（DeepSeek 全文翻译，保留原版式与插图）<span class="en">Structuring Machine Learning Projects II · Chinese translation</span></td><td class="sz">10.0 MB</td></tr>
+<tr><td><a href="02_CS230_深度学习/C4M1.pdf">C4M1.pdf</a></td><td>卷积神经网络基础（Coursera DLS 课程 slides）<span class="en">Foundations of Convolutional Networks</span></td><td class="sz">929.3 KB</td></tr>
+<tr class="zh"><td><a href="02_CS230_深度学习/C4M1_中文版.pdf">C4M1_中文版.pdf</a></td><td>卷积神经网络基础（Coursera DLS 课程 slides） · 中文翻译版（DeepSeek 全文翻译，保留原版式与插图）<span class="en">Foundations of Convolutional Networks · Chinese translation</span></td><td class="sz">10.1 MB</td></tr>
+<tr><td><a href="02_CS230_深度学习/C4M2.pdf">C4M2.pdf</a></td><td>深度卷积网络实例探究（Coursera DLS 课程 slides）<span class="en">Deep ConvNets: Case Studies</span></td><td class="sz">1.6 MB</td></tr>
+<tr class="zh"><td><a href="02_CS230_深度学习/C4M2_中文版.pdf">C4M2_中文版.pdf</a></td><td>深度卷积网络实例探究（Coursera DLS 课程 slides） · 中文翻译版（DeepSeek 全文翻译，保留原版式与插图）<span class="en">Deep ConvNets: Case Studies · Chinese translation</span></td><td class="sz">10.8 MB</td></tr>
+<tr><td><a href="02_CS230_深度学习/C4M3.pdf">C4M3.pdf</a></td><td>目标检测（Coursera DLS 课程 slides）<span class="en">Object Detection</span></td><td class="sz">1.4 MB</td></tr>
+<tr class="zh"><td><a href="02_CS230_深度学习/C4M3_中文版.pdf">C4M3_中文版.pdf</a></td><td>目标检测（Coursera DLS 课程 slides） · 中文翻译版（DeepSeek 全文翻译，保留原版式与插图）<span class="en">Object Detection · Chinese translation</span></td><td class="sz">10.5 MB</td></tr>
+<tr><td><a href="02_CS230_深度学习/C4M4.pdf">C4M4.pdf</a></td><td>人脸识别与神经风格迁移（Coursera DLS 课程 slides）<span class="en">Face Recognition and Neural Style Transfer</span></td><td class="sz">1.9 MB</td></tr>
+<tr class="zh"><td><a href="02_CS230_深度学习/C4M4_中文版.pdf">C4M4_中文版.pdf</a></td><td>人脸识别与神经风格迁移（Coursera DLS 课程 slides） · 中文翻译版（DeepSeek 全文翻译，保留原版式与插图）<span class="en">Face Recognition and Neural Style Transfer · Chinese translation</span></td><td class="sz">11.1 MB</td></tr>
+<tr><td><a href="02_CS230_深度学习/C5M1.pdf">C5M1.pdf</a></td><td>循环神经网络（RNN）（Coursera DLS 课程 slides）<span class="en">Recurrent Neural Networks</span></td><td class="sz">889.4 KB</td></tr>
+<tr class="zh"><td><a href="02_CS230_深度学习/C5M1_中文版.pdf">C5M1_中文版.pdf</a></td><td>循环神经网络（RNN）（Coursera DLS 课程 slides） · 中文翻译版（DeepSeek 全文翻译，保留原版式与插图）<span class="en">Recurrent Neural Networks · Chinese translation</span></td><td class="sz">10.0 MB</td></tr>
+<tr><td><a href="02_CS230_深度学习/C5M2.pdf">C5M2.pdf</a></td><td>词嵌入与自然语言处理（Coursera DLS 课程 slides）<span class="en">Word Embeddings and NLP</span></td><td class="sz">548.8 KB</td></tr>
+<tr class="zh"><td><a href="02_CS230_深度学习/C5M2_中文版.pdf">C5M2_中文版.pdf</a></td><td>词嵌入与自然语言处理（Coursera DLS 课程 slides） · 中文翻译版（DeepSeek 全文翻译，保留原版式与插图）<span class="en">Word Embeddings and NLP · Chinese translation</span></td><td class="sz">9.7 MB</td></tr>
+<tr><td><a href="02_CS230_深度学习/C5M3.pdf">C5M3.pdf</a></td><td>序列模型与注意力机制（Coursera DLS 课程 slides）<span class="en">Sequence Models and Attention</span></td><td class="sz">710.0 KB</td></tr>
+<tr class="zh"><td><a href="02_CS230_深度学习/C5M3_中文版.pdf">C5M3_中文版.pdf</a></td><td>序列模型与注意力机制（Coursera DLS 课程 slides） · 中文翻译版（DeepSeek 全文翻译，保留原版式与插图）<span class="en">Sequence Models and Attention · Chinese translation</span></td><td class="sz">9.9 MB</td></tr>
+<tr><td><a href="02_CS230_深度学习/C5M4.pdf">C5M4.pdf</a></td><td>序列模型总结与展望（Coursera DLS 课程 slides）<span class="en">Sequence Models: Summary</span></td><td class="sz">955.9 KB</td></tr>
+<tr class="zh"><td><a href="02_CS230_深度学习/C5M4_中文版.pdf">C5M4_中文版.pdf</a></td><td>序列模型总结与展望（Coursera DLS 课程 slides） · 中文翻译版（DeepSeek 全文翻译，保留原版式与插图）<span class="en">Sequence Models: Summary · Chinese translation</span></td><td class="sz">10.0 MB</td></tr>
+<tr><td><a href="02_CS230_深度学习/Lecture9.pdf">Lecture9.pdf</a></td><td>CS230 第 9 讲 slides（注意力机制与 Transformer）<span class="en">CS230 Lecture 9 slides</span></td><td class="sz">4.3 MB</td></tr>
+<tr class="zh"><td><a href="02_CS230_深度学习/Lecture9_中文版.pdf">Lecture9_中文版.pdf</a></td><td>CS230 第 9 讲 slides（注意力机制与 Transformer） · 中文翻译版（DeepSeek 全文翻译，保留原版式与插图）<span class="en">CS230 Lecture 9 slides · Chinese translation</span></td><td class="sz">13.2 MB</td></tr>
+<tr><td><a href="02_CS230_深度学习/Notation.pdf">Notation.pdf</a></td><td>CS230 符号约定<span class="en">Notation guide</span></td><td class="sz">255.7 KB</td></tr>
+<tr class="zh"><td><a href="02_CS230_深度学习/Notation_中文版.pdf">Notation_中文版.pdf</a></td><td>CS230 符号约定 · 中文翻译版（DeepSeek 全文翻译，保留原版式与插图）<span class="en">Notation guide · Chinese translation</span></td><td class="sz">9.5 MB</td></tr>
+<tr><td><a href="02_CS230_深度学习/Week1_slides.pdf">Week1_slides.pdf</a></td><td>CS230 第一周课程 slides<span class="en">CS230 Week 1 slides</span></td><td class="sz">25.4 MB</td></tr>
+<tr class="zh"><td><a href="02_CS230_深度学习/Week1_slides_中文版.pdf">Week1_slides_中文版.pdf</a></td><td>CS230 第一周课程 slides · 中文翻译版（DeepSeek 全文翻译，保留原版式与插图）<span class="en">CS230 Week 1 slides · Chinese translation</span></td><td class="sz">34.6 MB</td></tr>
+<tr><td><a href="02_CS230_深度学习/Week2_slides.pdf">Week2_slides.pdf</a></td><td>CS230 第二周课程 slides<span class="en">CS230 Week 2 slides</span></td><td class="sz">4.5 MB</td></tr>
+<tr class="zh"><td><a href="02_CS230_深度学习/Week2_slides_中文版.pdf">Week2_slides_中文版.pdf</a></td><td>CS230 第二周课程 slides · 中文翻译版（DeepSeek 全文翻译，保留原版式与插图）<span class="en">CS230 Week 2 slides · Chinese translation</span></td><td class="sz">13.7 MB</td></tr>
+<tr><td><a href="02_CS230_深度学习/lecture-notes-3.pdf">lecture-notes-3.pdf</a></td><td>CS230 讲义 3：神经网络基础与实现<span class="en">CS230 Lecture Notes 3</span></td><td class="sz">4.1 MB</td></tr>
+<tr class="zh"><td><a href="02_CS230_深度学习/lecture-notes-3_中文版.pdf">lecture-notes-3_中文版.pdf</a></td><td>CS230 讲义 3：神经网络基础与实现 · 中文翻译版（DeepSeek 全文翻译，保留原版式与插图）<span class="en">CS230 Lecture Notes 3 · Chinese translation</span></td><td class="sz">12.7 MB</td></tr>
+<tr><td><a href="02_CS230_深度学习/lecture-notes-4.pdf">lecture-notes-4.pdf</a></td><td>CS230 讲义 4：深度学习实践与优化<span class="en">CS230 Lecture Notes 4</span></td><td class="sz">26.8 MB</td></tr>
+<tr class="zh"><td><a href="02_CS230_深度学习/lecture-notes-4_中文版.pdf">lecture-notes-4_中文版.pdf</a></td><td>CS230 讲义 4：深度学习实践与优化 · 中文翻译版（DeepSeek 全文翻译，保留原版式与插图）<span class="en">CS230 Lecture Notes 4 · Chinese translation</span></td><td class="sz">35.8 MB</td></tr>
+<tr><td><a href="02_CS230_深度学习/lecture-notes-5.pdf">lecture-notes-5.pdf</a></td><td>CS230 讲义 5：卷积神经网络<span class="en">CS230 Lecture Notes 5</span></td><td class="sz">992.3 KB</td></tr>
+<tr class="zh"><td><a href="02_CS230_深度学习/lecture-notes-5_中文版.pdf">lecture-notes-5_中文版.pdf</a></td><td>CS230 讲义 5：卷积神经网络 · 中文翻译版（DeepSeek 全文翻译，保留原版式与插图）<span class="en">CS230 Lecture Notes 5 · Chinese translation</span></td><td class="sz">10.2 MB</td></tr>
+<tr><td><a href="02_CS230_深度学习/lecture-notes-6.pdf">lecture-notes-6.pdf</a></td><td>CS230 讲义 6：序列模型<span class="en">CS230 Lecture Notes 6</span></td><td class="sz">512.6 KB</td></tr>
+<tr class="zh"><td><a href="02_CS230_深度学习/lecture-notes-6_中文版.pdf">lecture-notes-6_中文版.pdf</a></td><td>CS230 讲义 6：序列模型 · 中文翻译版（DeepSeek 全文翻译，保留原版式与插图）<span class="en">CS230 Lecture Notes 6 · Chinese translation</span></td><td class="sz">9.7 MB</td></tr>
+<tr><td><a href="02_CS230_深度学习/lecture-notes-7.pdf">lecture-notes-7.pdf</a></td><td>CS230 讲义 7：神经网络的可解释性<span class="en">CS230 Lecture Notes 7: Interpretability of Neural Networks</span></td><td class="sz">70.5 MB</td></tr>
+<tr class="zh"><td><a href="02_CS230_深度学习/lecture-notes-7_中文版.pdf">lecture-notes-7_中文版.pdf</a></td><td>CS230 讲义 7：神经网络的可解释性 · 中文翻译版（DeepSeek 全文翻译，保留原版式与插图）<span class="en">CS230 Lecture Notes 7: Interpretability of Neural Networks · Chinese translation</span></td><td class="sz">79.5 MB</td></tr>
+<tr><td><a href="02_CS230_深度学习/lecture-notes-8.pdf">lecture-notes-8.pdf</a></td><td>CS230 讲义 8：课程总结与项目指导<span class="en">CS230 Lecture Notes 8</span></td><td class="sz">1.2 MB</td></tr>
+<tr class="zh"><td><a href="02_CS230_深度学习/lecture-notes-8_中文版.pdf">lecture-notes-8_中文版.pdf</a></td><td>CS230 讲义 8：课程总结与项目指导 · 中文翻译版（DeepSeek 全文翻译，保留原版式与插图）<span class="en">CS230 Lecture Notes 8 · Chinese translation</span></td><td class="sz">979.9 KB</td></tr>
+<tr><td><a href="02_CS230_深度学习/lecture-notes-9.pdf">lecture-notes-9.pdf</a></td><td>CS230 讲义 9：注意力与 Transformer<span class="en">CS230 Lecture Notes 9</span></td><td class="sz">3.4 MB</td></tr>
+<tr class="zh"><td><a href="02_CS230_深度学习/lecture-notes-9_中文版.pdf">lecture-notes-9_中文版.pdf</a></td><td>CS230 讲义 9：注意力与 Transformer · 中文翻译版（DeepSeek 全文翻译，保留原版式与插图）<span class="en">CS230 Lecture Notes 9 · Chinese translation</span></td><td class="sz">12.3 MB</td></tr>
 </tbody></table>
-<h2 id='03_机器学习专项课程讲义2022新版'>03_机器学习专项课程讲义(2022新版)<span class='sub'>Machine Learning Specialization (2022) &#183; Lecture Notes</span></h2>
-<p class='note'>Coursera 新版《Machine Learning Specialization》(2022) 的官方周讲义，按 C1/C2/C3 三门课、每周一份。<span class='en'>Official weekly lecture notes of the 2022 Machine Learning Specialization — one PDF per week, courses C1 to C3.</span></p>
+<h2 id="03_机器学习专项课程讲义(2022新版)">03_机器学习专项课程讲义(2022新版)<span class="en">Machine Learning Specialization (2022) · Lecture Notes</span></h2>
+<div class="desc">Coursera 新版《机器学习专项课程》（2022）官方讲义，按课程/周次拆分，配图与公式最完整。<span class="en">Official lecture notes of the 2022 Machine Learning Specialization, split by course and week.</span></div>
 <table><thead><tr><th>文件 / File</th><th>说明 / Description</th><th style="text-align:right">大小</th></tr></thead><tbody>
-<tr><td class='fn'><a href='03_%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0%E4%B8%93%E9%A1%B9%E8%AF%BE%E7%A8%8B%E8%AE%B2%E4%B9%89%282022%E6%96%B0%E7%89%88%29/C1_W1.pdf'>C1_W1.pdf</a></td><td class='ds'><div>新版机器学习专项课程 C1《监督学习：回归与分类》第 1 周官方讲义</div><div class='en'>Machine Learning Specialization C1 (Supervised Machine Learning: Regression and Classification) — Week 1 lecture notes</div></td><td class='sz'>9.02 MB</td></tr>
-<tr><td class='fn'><a href='03_%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0%E4%B8%93%E9%A1%B9%E8%AF%BE%E7%A8%8B%E8%AE%B2%E4%B9%89%282022%E6%96%B0%E7%89%88%29/C1_W2.pdf'>C1_W2.pdf</a></td><td class='ds'><div>新版机器学习专项课程 C1《监督学习：回归与分类》第 2 周官方讲义</div><div class='en'>Machine Learning Specialization C1 (Supervised Machine Learning: Regression and Classification) — Week 2 lecture notes</div></td><td class='sz'>2.77 MB</td></tr>
-<tr><td class='fn'><a href='03_%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0%E4%B8%93%E9%A1%B9%E8%AF%BE%E7%A8%8B%E8%AE%B2%E4%B9%89%282022%E6%96%B0%E7%89%88%29/C1_W3.pdf'>C1_W3.pdf</a></td><td class='ds'><div>新版机器学习专项课程 C1《监督学习：回归与分类》第 3 周官方讲义</div><div class='en'>Machine Learning Specialization C1 (Supervised Machine Learning: Regression and Classification) — Week 3 lecture notes</div></td><td class='sz'>5.69 MB</td></tr>
-<tr><td class='fn'><a href='03_%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0%E4%B8%93%E9%A1%B9%E8%AF%BE%E7%A8%8B%E8%AE%B2%E4%B9%89%282022%E6%96%B0%E7%89%88%29/C2_W1.pdf'>C2_W1.pdf</a></td><td class='ds'><div>新版机器学习专项课程 C2《进阶学习算法》第 1 周官方讲义</div><div class='en'>Machine Learning Specialization C2 (Advanced Learning Algorithms) — Week 1 lecture notes</div></td><td class='sz'>6.52 MB</td></tr>
-<tr><td class='fn'><a href='03_%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0%E4%B8%93%E9%A1%B9%E8%AF%BE%E7%A8%8B%E8%AE%B2%E4%B9%89%282022%E6%96%B0%E7%89%88%29/C2_W2.pdf'>C2_W2.pdf</a></td><td class='ds'><div>新版机器学习专项课程 C2《进阶学习算法》第 2 周官方讲义</div><div class='en'>Machine Learning Specialization C2 (Advanced Learning Algorithms) — Week 2 lecture notes</div></td><td class='sz'>4.14 MB</td></tr>
-<tr><td class='fn'><a href='03_%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0%E4%B8%93%E9%A1%B9%E8%AF%BE%E7%A8%8B%E8%AE%B2%E4%B9%89%282022%E6%96%B0%E7%89%88%29/C2_W3.pdf'>C2_W3.pdf</a></td><td class='ds'><div>新版机器学习专项课程 C2《进阶学习算法》第 3 周官方讲义</div><div class='en'>Machine Learning Specialization C2 (Advanced Learning Algorithms) — Week 3 lecture notes</div></td><td class='sz'>5.05 MB</td></tr>
-<tr><td class='fn'><a href='03_%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0%E4%B8%93%E9%A1%B9%E8%AF%BE%E7%A8%8B%E8%AE%B2%E4%B9%89%282022%E6%96%B0%E7%89%88%29/C2_W4.pdf'>C2_W4.pdf</a></td><td class='ds'><div>新版机器学习专项课程 C2《进阶学习算法》第 4 周官方讲义</div><div class='en'>Machine Learning Specialization C2 (Advanced Learning Algorithms) — Week 4 lecture notes</div></td><td class='sz'>3.12 MB</td></tr>
-<tr><td class='fn'><a href='03_%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0%E4%B8%93%E9%A1%B9%E8%AF%BE%E7%A8%8B%E8%AE%B2%E4%B9%89%282022%E6%96%B0%E7%89%88%29/C3_W1.pdf'>C3_W1.pdf</a></td><td class='ds'><div>新版机器学习专项课程 C3《无监督学习、推荐系统与强化学习》第 1 周官方讲义</div><div class='en'>Machine Learning Specialization C3 (Unsupervised Learning, Recommenders, Reinforcement Learning) — Week 1 lecture notes</div></td><td class='sz'>5.64 MB</td></tr>
-<tr><td class='fn'><a href='03_%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0%E4%B8%93%E9%A1%B9%E8%AF%BE%E7%A8%8B%E8%AE%B2%E4%B9%89%282022%E6%96%B0%E7%89%88%29/C3_W2.pdf'>C3_W2.pdf</a></td><td class='ds'><div>新版机器学习专项课程 C3《无监督学习、推荐系统与强化学习》第 2 周官方讲义</div><div class='en'>Machine Learning Specialization C3 (Unsupervised Learning, Recommenders, Reinforcement Learning) — Week 2 lecture notes</div></td><td class='sz'>3.88 MB</td></tr>
-<tr><td class='fn'><a href='03_%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0%E4%B8%93%E9%A1%B9%E8%AF%BE%E7%A8%8B%E8%AE%B2%E4%B9%89%282022%E6%96%B0%E7%89%88%29/C3_W3.pdf'>C3_W3.pdf</a></td><td class='ds'><div>新版机器学习专项课程 C3《无监督学习、推荐系统与强化学习》第 3 周官方讲义</div><div class='en'>Machine Learning Specialization C3 (Unsupervised Learning, Recommenders, Reinforcement Learning) — Week 3 lecture notes</div></td><td class='sz'>7.21 MB</td></tr>
+<tr><td><a href="03_机器学习专项课程讲义(2022新版)/C1_W1.pdf">C1_W1.pdf</a></td><td>监督学习与无监督学习概论（新版 MLS 讲义）<span class="en">Supervised vs Unsupervised Learning</span></td><td class="sz">9.0 MB</td></tr>
+<tr class="zh"><td><a href="03_机器学习专项课程讲义(2022新版)/C1_W1_中文版.pdf">C1_W1_中文版.pdf</a></td><td>监督学习与无监督学习概论（新版 MLS 讲义） · 中文翻译版（DeepSeek 全文翻译，保留原版式与插图）<span class="en">Supervised vs Unsupervised Learning · Chinese translation</span></td><td class="sz">17.0 MB</td></tr>
+<tr><td><a href="03_机器学习专项课程讲义(2022新版)/C1_W2.pdf">C1_W2.pdf</a></td><td>线性回归与梯度下降（新版 MLS 讲义）<span class="en">Linear Regression with Gradient Descent</span></td><td class="sz">3.7 MB</td></tr>
+<tr class="zh"><td><a href="03_机器学习专项课程讲义(2022新版)/C1_W2_中文版.pdf">C1_W2_中文版.pdf</a></td><td>线性回归与梯度下降（新版 MLS 讲义） · 中文翻译版（DeepSeek 全文翻译，保留原版式与插图）<span class="en">Linear Regression with Gradient Descent · Chinese translation</span></td><td class="sz">12.3 MB</td></tr>
+<tr><td><a href="03_机器学习专项课程讲义(2022新版)/C1_W3.pdf">C1_W3.pdf</a></td><td>分类与逻辑回归（新版 MLS 讲义）<span class="en">Classification and Logistic Regression</span></td><td class="sz">5.7 MB</td></tr>
+<tr class="zh"><td><a href="03_机器学习专项课程讲义(2022新版)/C1_W3_中文版.pdf">C1_W3_中文版.pdf</a></td><td>分类与逻辑回归（新版 MLS 讲义） · 中文翻译版（DeepSeek 全文翻译，保留原版式与插图）<span class="en">Classification and Logistic Regression · Chinese translation</span></td><td class="sz">14.0 MB</td></tr>
+<tr><td><a href="03_机器学习专项课程讲义(2022新版)/C2_W1.pdf">C2_W1.pdf</a></td><td>多变量线性回归（新版 MLS 讲义）<span class="en">Multiple Linear Regression</span></td><td class="sz">6.5 MB</td></tr>
+<tr class="zh"><td><a href="03_机器学习专项课程讲义(2022新版)/C2_W1_中文版.pdf">C2_W1_中文版.pdf</a></td><td>多变量线性回归（新版 MLS 讲义） · 中文翻译版（DeepSeek 全文翻译，保留原版式与插图）<span class="en">Multiple Linear Regression · Chinese translation</span></td><td class="sz">14.6 MB</td></tr>
+<tr><td><a href="03_机器学习专项课程讲义(2022新版)/C2_W2.pdf">C2_W2.pdf</a></td><td>特征工程与多项式回归（新版 MLS 讲义）<span class="en">Feature Engineering and Polynomial Regression</span></td><td class="sz">4.1 MB</td></tr>
+<tr class="zh"><td><a href="03_机器学习专项课程讲义(2022新版)/C2_W2_中文版.pdf">C2_W2_中文版.pdf</a></td><td>特征工程与多项式回归（新版 MLS 讲义） · 中文翻译版（DeepSeek 全文翻译，保留原版式与插图）<span class="en">Feature Engineering and Polynomial Regression · Chinese translation</span></td><td class="sz">12.6 MB</td></tr>
+<tr><td><a href="03_机器学习专项课程讲义(2022新版)/C2_W3.pdf">C2_W3.pdf</a></td><td>逻辑回归进阶与正则化（新版 MLS 讲义）<span class="en">Advanced Logistic Regression and Regularization</span></td><td class="sz">5.1 MB</td></tr>
+<tr class="zh"><td><a href="03_机器学习专项课程讲义(2022新版)/C2_W3_中文版.pdf">C2_W3_中文版.pdf</a></td><td>逻辑回归进阶与正则化（新版 MLS 讲义） · 中文翻译版（DeepSeek 全文翻译，保留原版式与插图）<span class="en">Advanced Logistic Regression and Regularization · Chinese translation</span></td><td class="sz">13.4 MB</td></tr>
+<tr><td><a href="03_机器学习专项课程讲义(2022新版)/C2_W4.pdf">C2_W4.pdf</a></td><td>决策树（新版 MLS 讲义）<span class="en">Decision Trees</span></td><td class="sz">3.1 MB</td></tr>
+<tr class="zh"><td><a href="03_机器学习专项课程讲义(2022新版)/C2_W4_中文版.pdf">C2_W4_中文版.pdf</a></td><td>决策树（新版 MLS 讲义） · 中文翻译版（DeepSeek 全文翻译，保留原版式与插图）<span class="en">Decision Trees · Chinese translation</span></td><td class="sz">12.1 MB</td></tr>
+<tr><td><a href="03_机器学习专项课程讲义(2022新版)/C3_W1.pdf">C3_W1.pdf</a></td><td>无监督学习与 K-means、异常检测（新版 MLS 讲义）<span class="en">Unsupervised Learning, K-means, Anomaly Detection</span></td><td class="sz">5.6 MB</td></tr>
+<tr class="zh"><td><a href="03_机器学习专项课程讲义(2022新版)/C3_W1_中文版.pdf">C3_W1_中文版.pdf</a></td><td>无监督学习与 K-means、异常检测（新版 MLS 讲义） · 中文翻译版（DeepSeek 全文翻译，保留原版式与插图）<span class="en">Unsupervised Learning, K-means, Anomaly Detection · Chinese translation</span></td><td class="sz">13.9 MB</td></tr>
+<tr><td><a href="03_机器学习专项课程讲义(2022新版)/C3_W2.pdf">C3_W2.pdf</a></td><td>推荐系统（新版 MLS 讲义）<span class="en">Recommender Systems</span></td><td class="sz">3.9 MB</td></tr>
+<tr class="zh"><td><a href="03_机器学习专项课程讲义(2022新版)/C3_W2_中文版.pdf">C3_W2_中文版.pdf</a></td><td>推荐系统（新版 MLS 讲义） · 中文翻译版（DeepSeek 全文翻译，保留原版式与插图）<span class="en">Recommender Systems · Chinese translation</span></td><td class="sz">12.1 MB</td></tr>
+<tr><td><a href="03_机器学习专项课程讲义(2022新版)/C3_W3.pdf">C3_W3.pdf</a></td><td>强化学习（新版 MLS 讲义）<span class="en">Reinforcement Learning</span></td><td class="sz">7.2 MB</td></tr>
+<tr class="zh"><td><a href="03_机器学习专项课程讲义(2022新版)/C3_W3_中文版.pdf">C3_W3_中文版.pdf</a></td><td>强化学习（新版 MLS 讲义） · 中文翻译版（DeepSeek 全文翻译，保留原版式与插图）<span class="en">Reinforcement Learning · Chinese translation</span></td><td class="sz">15.0 MB</td></tr>
 </tbody></table>
-<h2 id='04_中文笔记'>04_中文笔记<span class='sub'>Chinese Study Notes</span></h2>
-<p class='note'>中文笔记：一份机器学习（Coursera 旧版），一份深度学习专项全套 799 页。<span class='en'>Chinese study notes: one for the classic Coursera ML course, one complete 799-page set for the Deep Learning Specialization.</span></p>
+<h2 id="04_中文笔记">04_中文笔记<span class="en">Chinese Study Notes (community)</span></h2>
+<div class="desc">社区开源中文笔记，适合快速通读。<span class="en">Community open-source Chinese notes, good for a fast read-through.</span></div>
 <table><thead><tr><th>文件 / File</th><th>说明 / Description</th><th style="text-align:right">大小</th></tr></thead><tbody>
-<tr><td class='fn'><a href='04_%E4%B8%AD%E6%96%87%E7%AC%94%E8%AE%B0/%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0%E4%B8%93%E9%A1%B9%E8%AF%BE%E7%A8%8B%E4%B8%AD%E6%96%87%E7%AC%94%E8%AE%B0_799%E9%A1%B5v5.72.pdf'>深度学习专项课程中文笔记_799页v5.72.pdf</a></td><td class='ds'><div>深度学习专项课程全套中文笔记，799 页，可当教材或直接打印</div><div class='en'>Deep Learning Specialization — complete Chinese notes, 799 pages</div></td><td class='sz'>21.71 MB</td></tr>
-<tr><td class='fn'><a href='04_%E4%B8%AD%E6%96%87%E7%AC%94%E8%AE%B0/%E5%90%B4%E6%81%A9%E8%BE%BE%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0%E4%B8%AA%E4%BA%BA%E7%AC%94%E8%AE%B0_%E4%B8%AD%E6%96%87%E5%AE%8C%E6%95%B4%E7%89%88v5.52.pdf'>吴恩达机器学习个人笔记_中文完整版v5.52.pdf</a></td><td class='ds'><div>Coursera 版机器学习课程中文笔记（黄海广整理），A4 打印版</div><div class='en'>Coursera Machine Learning — complete Chinese notes v5.52, by Huang Haiguang (A4 print edition)</div></td><td class='sz'>8.07 MB</td></tr>
+<tr><td><a href="04_中文笔记/吴恩达机器学习个人笔记_中文完整版v5.52.pdf">吴恩达机器学习个人笔记_中文完整版v5.52.pdf</a></td><td>黄海广团队整理的中文个人笔记（v5.52，336 页）<span class="en">Chinese study notes v5.52</span></td><td class="sz">8.1 MB</td></tr>
+<tr><td><a href="04_中文笔记/深度学习专项课程中文笔记_799页v5.72.pdf">深度学习专项课程中文笔记_799页v5.72.pdf</a></td><td>深度学习专项课程中文笔记（V5.72，799 页）<span class="en">DLS Chinese notes v5.72 (799 pages)</span></td><td class="sz">21.7 MB</td></tr>
 </tbody></table>
-<h2 id='05_课程大纲与教案'>05_课程大纲与教案<span class='sub'>Syllabi and Teaching Plans</span></h2>
-<p class='note'>两门课的教学安排，逐次课 / 逐周讲什么、配套读哪份材料。<span class='en'>Course syllabi: what is covered each session or week, and which reading goes with it.</span></p>
+<h2 id="05_课程大纲与教案">05_课程大纲与教案<span class="en">Syllabi and Teaching Plans</span></h2>
+<div class="desc">两门课的课程大纲与讲授安排，可当教案骨架参考。<span class="en">Syllabi and teaching schedules of both courses.</span></div>
 <table><thead><tr><th>文件 / File</th><th>说明 / Description</th><th style="text-align:right">大小</th></tr></thead><tbody>
-<tr><td class='fn'><a href='05_%E8%AF%BE%E7%A8%8B%E5%A4%A7%E7%BA%B2%E4%B8%8E%E6%95%99%E6%A1%88/CS229_%E8%AF%BE%E7%A8%8B%E5%A4%A7%E7%BA%B2_fall2022.html'>CS229_课程大纲_fall2022.html</a></td><td class='ds'><div>CS229 大纲网页存档，保留原始排版与站内链接</div><div class='en'>CS229 syllabus — archived HTML with original layout and links</div></td><td class='sz'>11 KB</td></tr>
-<tr><td class='fn'><a href='05_%E8%AF%BE%E7%A8%8B%E5%A4%A7%E7%BA%B2%E4%B8%8E%E6%95%99%E6%A1%88/CS229_%E8%AF%BE%E7%A8%8B%E5%A4%A7%E7%BA%B2_fall2022.pdf'>CS229_课程大纲_fall2022.pdf</a></td><td class='ds'><div>CS229 逐次课的教学安排与配套阅读</div><div class='en'>CS229 syllabus — session-by-session schedule and reading</div></td><td class='sz'>105 KB</td></tr>
-<tr><td class='fn'><a href='05_%E8%AF%BE%E7%A8%8B%E5%A4%A7%E7%BA%B2%E4%B8%8E%E6%95%99%E6%A1%88/CS230_%E8%AF%BE%E7%A8%8B%E5%A4%A7%E7%BA%B2_syllabus.html'>CS230_课程大纲_syllabus.html</a></td><td class='ds'><div>CS230 大纲网页存档，保留原始排版与站内链接</div><div class='en'>CS230 syllabus — archived HTML with original layout and links</div></td><td class='sz'>26 KB</td></tr>
-<tr><td class='fn'><a href='05_%E8%AF%BE%E7%A8%8B%E5%A4%A7%E7%BA%B2%E4%B8%8E%E6%95%99%E6%A1%88/CS230_%E8%AF%BE%E7%A8%8B%E5%A4%A7%E7%BA%B2_syllabus.pdf'>CS230_课程大纲_syllabus.pdf</a></td><td class='ds'><div>CS230 逐周安排、作业与评分构成</div><div class='en'>CS230 syllabus — weekly schedule, assignments and grading</div></td><td class='sz'>269 KB</td></tr>
+<tr><td><a href="05_课程大纲与教案/CS229_课程大纲_fall2022.html">CS229_课程大纲_fall2022.html</a></td><td>2022 秋季课程大纲与日程安排<span class="en">CS229 syllabus, Fall 2022</span></td><td class="sz">10.6 KB</td></tr>
+<tr><td><a href="05_课程大纲与教案/CS229_课程大纲_fall2022.pdf">CS229_课程大纲_fall2022.pdf</a></td><td>2022 秋季课程大纲与日程安排<span class="en">CS229 syllabus, Fall 2022</span></td><td class="sz">104.7 KB</td></tr>
+<tr class="zh"><td><a href="05_课程大纲与教案/CS229_课程大纲_fall2022_中文版.pdf">CS229_课程大纲_fall2022_中文版.pdf</a></td><td>2022 秋季课程大纲与日程安排 · 中文翻译版（DeepSeek 全文翻译，保留原版式与插图）<span class="en">CS229 syllabus, Fall 2022 · Chinese translation</span></td><td class="sz">9.3 MB</td></tr>
+<tr><td><a href="05_课程大纲与教案/CS230_课程大纲_syllabus.html">CS230_课程大纲_syllabus.html</a></td><td>CS230 课程大纲，含评分构成与项目要求<span class="en">CS230 syllabus with grading and project requirements</span></td><td class="sz">26.6 KB</td></tr>
+<tr><td><a href="05_课程大纲与教案/CS230_课程大纲_syllabus.pdf">CS230_课程大纲_syllabus.pdf</a></td><td>CS230 课程大纲，含评分构成与项目要求<span class="en">CS230 syllabus with grading and project requirements</span></td><td class="sz">268.6 KB</td></tr>
+<tr class="zh"><td><a href="05_课程大纲与教案/CS230_课程大纲_syllabus_中文版.pdf">CS230_课程大纲_syllabus_中文版.pdf</a></td><td>CS230 课程大纲，含评分构成与项目要求 · 中文翻译版（DeepSeek 全文翻译，保留原版式与插图）<span class="en">CS230 syllabus with grading and project requirements · Chinese translation</span></td><td class="sz">9.5 MB</td></tr>
 </tbody></table>
-<h2 id='06_速查表Cheatsheet'>06_速查表Cheatsheet<span class='sub'>Cheatsheets</span></h2>
-<p class='note'>CS229 助教做的中文版一页纸速查表，复习和考前翻最合适。<span class='en'>One-page Chinese cheatsheets by the CS229 teaching assistants.</span></p>
+<h2 id="06_速查表Cheatsheet">06_速查表Cheatsheet<span class="en">Cheatsheets</span></h2>
+<div class="desc">一页纸速查表，复习用。<span class="en">One-page cheatsheets for review.</span></div>
 <table><thead><tr><th>文件 / File</th><th>说明 / Description</th><th style="text-align:right">大小</th></tr></thead><tbody>
-<tr><td class='fn'><a href='06_%E9%80%9F%E6%9F%A5%E8%A1%A8Cheatsheet/CS229%E9%80%9F%E6%9F%A5%E8%A1%A8_%E4%BB%A3%E6%95%B0%E4%B8%8E%E5%BE%AE%E7%A7%AF%E5%88%86%E5%A4%8D%E4%B9%A0_%E4%B8%AD%E6%96%87.pdf'>CS229速查表_代数与微积分复习_中文.pdf</a></td><td class='ds'><div>一页纸速查表：线性代数与微积分复习</div><div class='en'>Cheatsheet — Algebra and Calculus Refresher</div></td><td class='sz'>474 KB</td></tr>
-<tr><td class='fn'><a href='06_%E9%80%9F%E6%9F%A5%E8%A1%A8Cheatsheet/CS229%E9%80%9F%E6%9F%A5%E8%A1%A8_%E6%A6%82%E7%8E%87%E7%BB%9F%E8%AE%A1%E5%A4%8D%E4%B9%A0_%E4%B8%AD%E6%96%87.pdf'>CS229速查表_概率统计复习_中文.pdf</a></td><td class='ds'><div>一页纸速查表：概率与统计复习</div><div class='en'>Cheatsheet — Probabilities and Statistics Refresher</div></td><td class='sz'>514 KB</td></tr>
-<tr><td class='fn'><a href='06_%E9%80%9F%E6%9F%A5%E8%A1%A8Cheatsheet/CS229%E9%80%9F%E6%9F%A5%E8%A1%A8_%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0%E6%8A%80%E5%B7%A7_%E4%B8%AD%E6%96%87.pdf'>CS229速查表_机器学习技巧_中文.pdf</a></td><td class='ds'><div>一页纸速查表：机器学习技巧与调参</div><div class='en'>Cheatsheet — Machine Learning Tips and Tricks</div></td><td class='sz'>787 KB</td></tr>
-<tr><td class='fn'><a href='06_%E9%80%9F%E6%9F%A5%E8%A1%A8Cheatsheet/CS229%E9%80%9F%E6%9F%A5%E8%A1%A8_%E7%9B%91%E7%9D%A3%E5%AD%A6%E4%B9%A0_%E4%B8%AD%E6%96%87.pdf'>CS229速查表_监督学习_中文.pdf</a></td><td class='ds'><div>一页纸速查表：监督学习</div><div class='en'>Cheatsheet — Supervised Learning</div></td><td class='sz'>918 KB</td></tr>
-<tr><td class='fn'><a href='06_%E9%80%9F%E6%9F%A5%E8%A1%A8Cheatsheet/CS229%E9%80%9F%E6%9F%A5%E8%A1%A8_%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0_%E4%B8%AD%E6%96%87.pdf'>CS229速查表_深度学习_中文.pdf</a></td><td class='ds'><div>一页纸速查表：深度学习</div><div class='en'>Cheatsheet — Deep Learning</div></td><td class='sz'>570 KB</td></tr>
-<tr><td class='fn'><a href='06_%E9%80%9F%E6%9F%A5%E8%A1%A8Cheatsheet/CS229%E9%80%9F%E6%9F%A5%E8%A1%A8_%E6%97%A0%E7%9B%91%E7%9D%A3%E5%AD%A6%E4%B9%A0_%E4%B8%AD%E6%96%87.pdf'>CS229速查表_无监督学习_中文.pdf</a></td><td class='ds'><div>一页纸速查表：无监督学习</div><div class='en'>Cheatsheet — Unsupervised Learning</div></td><td class='sz'>673 KB</td></tr>
-</tbody></table>
-<h2 id='root'>根目录文件<span class='sub'>Root files</span></h2>
-<table><thead><tr><th>文件 / File</th><th>说明 / Description</th><th style="text-align:right">大小</th></tr></thead><tbody>
-<tr><td class='fn'><a href='index.html'>index.html</a></td><td class='ds'><div>本索引页（双击用浏览器打开）</div><div class='en'>This index page (open in a browser)</div></td><td class='sz'>22 KB</td></tr>
-<tr><td class='fn'><a href='README.md'>README.md</a></td><td class='ds'><div>资料说明、来源与版权备注</div><div class='en'>Notes on contents, sources and licensing</div></td><td class='sz'>5 KB</td></tr>
+<tr><td><a href="06_速查表Cheatsheet/CS229速查表_代数与微积分复习_中文.pdf">CS229速查表_代数与微积分复习_中文.pdf</a></td><td>CS229 中文速查表：<span class="en">CS229 cheatsheet</span></td><td class="sz">473.7 KB</td></tr>
+<tr><td><a href="06_速查表Cheatsheet/CS229速查表_无监督学习_中文.pdf">CS229速查表_无监督学习_中文.pdf</a></td><td>CS229 中文速查表：<span class="en">CS229 cheatsheet</span></td><td class="sz">672.7 KB</td></tr>
+<tr><td><a href="06_速查表Cheatsheet/CS229速查表_机器学习技巧_中文.pdf">CS229速查表_机器学习技巧_中文.pdf</a></td><td>CS229 中文速查表：<span class="en">CS229 cheatsheet</span></td><td class="sz">786.7 KB</td></tr>
+<tr><td><a href="06_速查表Cheatsheet/CS229速查表_概率统计复习_中文.pdf">CS229速查表_概率统计复习_中文.pdf</a></td><td>CS229 中文速查表：<span class="en">CS229 cheatsheet</span></td><td class="sz">513.5 KB</td></tr>
+<tr><td><a href="06_速查表Cheatsheet/CS229速查表_深度学习_中文.pdf">CS229速查表_深度学习_中文.pdf</a></td><td>CS229 中文速查表：<span class="en">CS229 cheatsheet</span></td><td class="sz">569.9 KB</td></tr>
+<tr><td><a href="06_速查表Cheatsheet/CS229速查表_监督学习_中文.pdf">CS229速查表_监督学习_中文.pdf</a></td><td>CS229 中文速查表：<span class="en">CS229 cheatsheet</span></td><td class="sz">917.7 KB</td></tr>
 </tbody></table>
 <footer>
-Sources / 来源：Stanford CS229 &amp; CS230 (cs229.stanford.edu, cs230.stanford.edu, see.stanford.edu) · DeepLearning.AI / Coursera · Chinese notes by Huang Haiguang et al.<br>
-All materials belong to their original authors. Personal study only, no commercial use. 版权归原作者所有，仅供个人学习。
-</footer>
-</div>
+来源：斯坦福 CS229 / CS230 官网与 Stanford SEE、Coursera 机器学习专项课程讲义（经开源镜像）、黄海广团队开源中文笔记。<br>
+课程文字与讲义版权归 Stanford University、DeepLearning.AI 与原作者所有；本仓库仅为个人学习整理的副本，不作商业用途，原作者要求即删。<br>
+Chinese translations generated locally with DeepSeek API; keep the English originals alongside.
+</footer></div>
 <script>
-const q = document.getElementById('q');
-q.addEventListener('input', () => {
-  const v = q.value.trim().toLowerCase();
-  document.querySelectorAll('table tbody tr').forEach(tr => {
-    tr.style.display = (!v || tr.innerText.toLowerCase().includes(v)) ? '' : 'none';
+const q=document.getElementById('q');
+q.addEventListener('input',()=>{
+  const v=q.value.trim().toLowerCase();
+  document.querySelectorAll('table').forEach(t=>{
+    let shown=0;
+    t.querySelectorAll('tbody tr').forEach(tr=>{
+      const ok=!v||tr.textContent.toLowerCase().includes(v);
+      tr.style.display=ok?'':'none'; if(ok)shown++;
+    });
+    const sec=t.previousElementSibling;  // table 前的 h2 或 desc
+    t.style.display=shown?'':'none';
+    const h=t.parentElement.querySelector('h2')||null;
   });
-  document.querySelectorAll('h2').forEach(h => {
-    let n = h.nextElementSibling;
-    if (n && n.tagName === 'P') n = n.nextElementSibling;
-    if (!n || n.tagName !== 'TABLE') return;
-    const any = [...n.querySelectorAll('tbody tr')].some(tr => tr.style.display !== 'none');
-    n.style.display = any ? '' : 'none';
+  document.querySelectorAll('h2').forEach(h=>{
+    let n=h.nextElementSibling, tbl=null;
+    while(n && n.tagName!=='H2'){ if(n.tagName==='TABLE'){tbl=n;break;} n=n.nextElementSibling; }
+    h.style.display = !v || (tbl && tbl.style.display!=='none') ? '' : 'none';
   });
 });
-</script>
-</body></html>
+</script></body></html>
